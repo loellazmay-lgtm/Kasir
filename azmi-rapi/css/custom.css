@@ -1,0 +1,213 @@
+/* SAZPAD STORE - Custom Professional UI */
+:root {
+  --brand-primary: #1e293b;
+  --brand-accent: #dc2626;
+  --brand-accent-hover: #b91c1c;
+  --brand-bg: #f1f5f9;
+  --brand-surface: #ffffff;
+  --brand-border: #e2e8f0;
+  --brand-text: #0f172a;
+  --brand-muted: #64748b;
+}
+
+body {
+  background-color: var(--brand-bg);
+  color: var(--brand-text);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header & Navbar */
+.store-banner {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #334155 100%);
+  color: #ffffff;
+  border-bottom: 3px solid var(--brand-accent);
+}
+
+.store-banner .brand-logo {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 4px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.store-navbar {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid var(--brand-border);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.store-navbar .nav-link {
+  color: #475569;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.5rem 0.95rem;
+  margin-right: 0.25rem;
+  transition: all 0.15s ease-in-out;
+}
+
+.store-navbar .nav-link:hover {
+  background-color: #f8fafc;
+  color: var(--brand-text);
+}
+
+.store-navbar .nav-link.active {
+  background-color: var(--brand-primary) !important;
+  color: #ffffff !important;
+}
+
+.store-navbar .nav-link.logout-link {
+  color: var(--brand-accent);
+}
+
+.store-navbar .nav-link.logout-link:hover {
+  background-color: #fef2f2;
+  color: var(--brand-accent-hover);
+}
+
+/* Cards & Containers */
+.card-clean {
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.card-clean .card-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--brand-border);
+  padding: 1rem 1.25rem;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+  font-weight: 600;
+}
+
+/* Tables */
+.table-clean thead th {
+  background-color: #f8fafc;
+  color: #334155;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  border-bottom: 2px solid var(--brand-border);
+  padding: 0.85rem 0.75rem;
+  white-space: nowrap;
+}
+
+.table-clean tbody td {
+  padding: 0.8rem 0.75rem;
+  vertical-align: middle;
+  border-color: #f1f5f9;
+}
+
+/* Buttons & Forms */
+.btn-brand {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary);
+  color: #ffffff;
+}
+
+.btn-brand:hover {
+  background-color: #0f172a;
+  border-color: #0f172a;
+  color: #ffffff;
+}
+
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #ffffff;
+}
+
+.btn-accent:hover {
+  background-color: var(--brand-accent-hover);
+  border-color: var(--brand-accent-hover);
+  color: #ffffff;
+}
+
+.form-control, .form-select {
+  border-radius: 8px;
+  border-color: #cbd5e1;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 0.2rem rgba(30, 41, 59, 0.15);
+}
+
+/* Login Page */
+.login-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.login-card {
+  max-width: 900px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--brand-border);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  background: #ffffff;
+}
+
+.login-brand-side {
+  background: linear-gradient(155deg, #0f172a 0%, #1e293b 70%, #334155 100%);
+  color: #ffffff;
+  padding: 2.5rem;
+}
+
+.login-brand-side img {
+  max-width: 180px;
+  background: #ffffff;
+  border-radius: 50%;
+  padding: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Footer */
+.store-footer {
+  margin-top: auto;
+  background-color: #ffffff;
+  border-top: 1px solid var(--brand-border);
+  color: var(--brand-muted);
+  font-size: 0.875rem;
+}
+
+/* Receipt / Print Styling */
+.receipt-box {
+  max-width: 460px;
+  margin: 2rem auto;
+  background: #ffffff;
+  border: 1px dashed #94a3b8;
+  border-radius: 10px;
+  padding: 1.75rem;
+  font-family: 'Courier New', Courier, monospace;
+  color: #000000;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .receipt-box {
+    max-width: 100%;
+    margin: 0;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+}
